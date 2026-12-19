@@ -1,5 +1,7 @@
 # Unified Embeddings PyTorch Implementation
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This project is a simple implementation of a Unified Embedding paper. 
 
 The model uses a single embedding table to encode multiple different categorical features in order to save memory and computation time when dealing with large-scale systems.
@@ -33,6 +35,6 @@ The main features of this project include:
 
 ## Licensing
 
-The code in this project is licensed under MIT license.
+The code in this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 PS: if you find it useful, please 🌟 the repo, thanks!
